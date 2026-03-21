@@ -102,7 +102,7 @@ main
 | 死因 enum | 発動条件 |
 |---|---|
 | `ImpactDeath` | 着地時の速度がしきい値超過 |
-| `BurnDeath` | 炎タグとの接触（Stage2用）|
+| `BurnDeath` | 炎タグとの接触（Stage 2用）|
 | `DrownDeath` | 水中判定かつ浮き輪なし |
 | `SuffocationDeath` | 高高度フラグON かつ酸素装置なし |
 | `SharkDeath` | サメの口コライダーに接触 |
